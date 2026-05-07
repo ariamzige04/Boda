@@ -1,0 +1,120 @@
+.eer-admin-wrap .eer-grid{display:grid;grid-template-columns:minmax(320px,420px) 1fr;gap:20px;align-items:start}
+.eer-admin-wrap .eer-panel{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:20px;box-shadow:0 12px 32px rgba(15,23,42,.05)}
+.eer-admin-wrap .eer-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin:20px 0}
+.eer-admin-wrap .eer-card{background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:18px}
+.eer-admin-wrap .eer-card-value{font-size:28px;font-weight:700;color:#111827}
+.eer-admin-wrap .eer-card-label{color:#6b7280;margin-top:6px}
+.eer-admin-wrap .eer-inline-filter{margin:16px 0}
+.eer-admin-wrap .eer-inline-filter form{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.eer-admin-wrap .eer-table input[type=text]{width:100%}
+.eer-admin-wrap .eer-link-stack{display:grid;gap:8px}
+.eer-admin-wrap .description{color:#6b7280}
+@media (max-width:1100px){.eer-admin-wrap .eer-grid{grid-template-columns:1fr}}
+.eer-filter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;align-items:end}.eer-filter-actions{display:flex;gap:8px;align-items:center}.eer-break-all{word-break:break-all}.eer-table code{white-space:normal}
+.wrap.eer-admin-wrap{max-width:none;margin-right:20px}.eer-admin-wrap .eer-grid{grid-template-columns:minmax(360px,520px) minmax(0,1fr)}.eer-admin-wrap .eer-panel-full{grid-column:1 / -1}.eer-admin-wrap .eer-panel .eer-table{width:100%;table-layout:auto}.eer-admin-wrap .eer-panel{overflow:visible;max-width:100%}.eer-admin-wrap .eer-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 14px}.eer-admin-wrap .eer-link-stack{min-width:260px}.eer-admin-wrap .eer-table td,.eer-admin-wrap .eer-table th{vertical-align:top}.eer-admin-wrap .eer-break-word{word-break:break-word}@media (min-width:1400px){.eer-admin-wrap .eer-grid{grid-template-columns:minmax(420px,560px) minmax(0,1fr)}}
+.eer-admin-wrap .eer-link-style-badge{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:#f3f4f6;color:#111827;font-size:12px;line-height:1.2;font-weight:600;max-width:220px}
+.eer-admin-wrap .eer-link-style-short{background:#ecfdf5;color:#065f46}
+.eer-admin-wrap .eer-link-style-secure{background:#eff6ff;color:#1d4ed8}
+.eer-admin-wrap .eer-link-variants{display:block;line-height:1.5}
+.eer-admin-wrap .eer-invite-roster{margin:16px 0;padding:16px;border:1px solid #e5e7eb;border-radius:16px;background:#f9fafb}
+.eer-admin-wrap .eer-invite-roster h3{margin:0 0 8px}
+.eer-admin-wrap .eer-roster-row{margin:12px 0}
+.eer-admin-wrap .eer-preline{white-space:pre-line;display:block;line-height:1.55}
+.eer-admin-wrap .eer-link-primary-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.eer-admin-wrap .eer-action-menu{position:relative;display:inline-block;max-width:100%}
+.eer-admin-wrap .eer-action-menu summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #2271b1;border-radius:4px;padding:3px 10px;min-height:26px;background:#f6f7f7;color:#2271b1;font-weight:500}
+.eer-admin-wrap .eer-action-menu summary::-webkit-details-marker{display:none}
+.eer-admin-wrap .eer-action-menu[open] summary{background:#fff;color:#135e96}
+.eer-admin-wrap .eer-action-menu-content{position:absolute;z-index:20;top:calc(100% + 6px);left:0;min-width:220px;background:#fff;border:1px solid #dcdcde;border-radius:12px;box-shadow:0 16px 38px rgba(15,23,42,.15);padding:8px;display:grid;gap:6px}
+.eer-admin-wrap .eer-action-menu-content .button{width:100%;text-align:left;justify-content:flex-start;white-space:normal}
+.eer-admin-wrap .eer-copy-link{cursor:pointer}
+.eer-admin-wrap .eer-roster-row{padding:12px;border:1px solid #e5e7eb;border-radius:12px;background:#fff}
+.eer-admin-wrap .eer-roster-contact-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:8px}
+.eer-admin-wrap .eer-roster-contact-fields p{margin:0}
+@media (max-width:782px){.eer-admin-wrap .eer-action-menu-content{position:static;margin-top:6px;box-shadow:none}.eer-admin-wrap .eer-link-primary-actions{display:grid;grid-template-columns:1fr}.eer-admin-wrap .eer-link-primary-actions .button,.eer-admin-wrap .eer-action-menu summary{width:100%;box-sizing:border-box}}
+.eer-admin-wrap .eer-pdf-info-block{margin:16px 0;padding:16px;border:1px solid #dbeafe;border-radius:16px;background:linear-gradient(180deg,#eff6ff,#fff);box-shadow:0 10px 26px rgba(37,99,235,.08)}
+.eer-admin-wrap .eer-pdf-info-block h3{margin:0 0 8px;color:#1e3a8a}
+.eer-admin-wrap .eer-roster-visibility-option{margin:10px 0 0;padding:12px 14px;border:1px solid #e5e7eb;border-radius:14px;background:#fff}
+.eer-admin-wrap .eer-share-modal{position:fixed;inset:0;z-index:100000;display:none;align-items:center;justify-content:center;background:rgba(15,23,42,.45);padding:20px;box-sizing:border-box}
+.eer-admin-wrap .eer-share-modal.is-open{display:flex}
+.eer-admin-wrap .eer-share-dialog{position:relative;width:min(680px,100%);max-height:calc(100vh - 60px);overflow:auto;background:#fff;border-radius:18px;padding:22px;box-shadow:0 24px 70px rgba(15,23,42,.28)}
+.eer-admin-wrap .eer-share-dialog h3{margin:0 42px 8px 0;font-size:20px;line-height:1.25}
+.eer-admin-wrap .eer-share-close{position:absolute;right:14px;top:12px;width:34px;height:34px;border:1px solid #d1d5db;border-radius:999px;background:#fff;color:#111827;font-size:24px;line-height:30px;cursor:pointer}
+.eer-admin-wrap .eer-share-close:hover{background:#f3f4f6}
+.eer-admin-wrap .eer-share-section{margin-top:14px;padding:14px;border:1px solid #e5e7eb;border-radius:14px;background:#f9fafb}
+.eer-admin-wrap .eer-share-section h4{margin:0 0 10px;font-size:14px;color:#111827}
+.eer-admin-wrap .eer-share-section-muted{background:#fff7ed;border-color:#fed7aa}
+.eer-admin-wrap .eer-share-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.eer-admin-wrap .eer-share-actions .button{white-space:normal;text-align:center}
+.eer-admin-wrap .eer-share-footer{margin-top:16px;text-align:right}
+body.eer-share-modal-open{overflow:hidden}
+@media (max-width:782px){.eer-admin-wrap .eer-share-actions{display:grid;grid-template-columns:1fr}.eer-admin-wrap .eer-share-actions .button{width:100%;box-sizing:border-box}.eer-admin-wrap .eer-share-dialog{padding:18px}.eer-admin-wrap .eer-share-modal{padding:12px}}
+
+
+/* v1.8.3: responsive admin tables and panels */
+.eer-admin-wrap,
+.eer-admin-wrap *{box-sizing:border-box}
+.eer-admin-wrap{max-width:100%}
+.eer-admin-wrap input[type="text"],
+.eer-admin-wrap input[type="email"],
+.eer-admin-wrap input[type="url"],
+.eer-admin-wrap input[type="search"],
+.eer-admin-wrap input[type="number"],
+.eer-admin-wrap input[type="date"],
+.eer-admin-wrap input[type="password"],
+.eer-admin-wrap select,
+.eer-admin-wrap textarea{max-width:100%}
+.eer-admin-wrap .eer-panel{overflow:visible;max-width:100%}
+.eer-admin-wrap .eer-panel-full{overflow-x:auto;overflow-y:visible;-webkit-overflow-scrolling:touch}
+.eer-admin-wrap .eer-table{width:100%;max-width:100%}
+.eer-admin-wrap .eer-table td,
+.eer-admin-wrap .eer-table th{overflow-wrap:anywhere;word-break:normal}
+.eer-admin-wrap .button{max-width:100%;white-space:normal}
+
+@media (max-width:782px){
+  .wrap.eer-admin-wrap{margin-right:10px;margin-left:0;max-width:calc(100vw - 20px)}
+  .eer-admin-wrap .eer-grid{display:block;grid-template-columns:1fr}
+  .eer-admin-wrap .eer-panel{padding:14px;border-radius:14px;margin:0 0 16px;overflow:visible}
+  .eer-admin-wrap .eer-panel-full{overflow:visible}
+  .eer-admin-wrap .eer-cards{grid-template-columns:1fr;gap:10px}
+  .eer-admin-wrap .eer-card{padding:14px;border-radius:14px}
+  .eer-admin-wrap .eer-inline-filter form,
+  .eer-admin-wrap .eer-filter-grid{display:grid;grid-template-columns:1fr;gap:10px}
+  .eer-admin-wrap .eer-inline-filter select,
+  .eer-admin-wrap .eer-filter-grid select,
+  .eer-admin-wrap .eer-filter-grid input{width:100%}
+  .eer-admin-wrap .eer-filter-actions{display:grid;grid-template-columns:1fr;gap:8px}
+  .eer-admin-wrap .eer-filter-actions .button,
+  .eer-admin-wrap .eer-toolbar .button{width:100%;text-align:center}
+  .eer-admin-wrap .eer-roster-row,
+  .eer-admin-wrap .eer-pdf-info-block,
+  .eer-admin-wrap .eer-invite-roster,
+  .eer-admin-wrap .eer-roster-visibility-option{border-radius:12px;padding:12px}
+
+  .eer-admin-wrap .eer-table{display:block;border:0;background:transparent;box-shadow:none;min-width:0!important}
+  .eer-admin-wrap .eer-table thead{display:none}
+  .eer-admin-wrap .eer-table tbody{display:grid;gap:12px;width:100%}
+  .eer-admin-wrap .eer-table tr{display:block;width:100%;border:1px solid #dcdcde;border-radius:14px;background:#fff;box-shadow:0 8px 22px rgba(15,23,42,.06);padding:8px 12px}
+  .eer-admin-wrap .eer-table tr:nth-child(odd),
+  .eer-admin-wrap .eer-table tr:nth-child(even){background:#fff}
+  .eer-admin-wrap .eer-table td{display:grid;grid-template-columns:minmax(105px,38%) minmax(0,1fr);gap:10px;align-items:start;width:100%!important;border:0!important;border-bottom:1px solid #f0f0f1!important;padding:10px 0!important;min-height:0;overflow:visible;text-align:left}
+  .eer-admin-wrap .eer-table td:last-child{border-bottom:0!important}
+  .eer-admin-wrap .eer-table td::before{content:attr(data-label);font-weight:700;color:#1d2327;line-height:1.35}
+  .eer-admin-wrap .eer-table td[data-label=""]{grid-template-columns:1fr}
+  .eer-admin-wrap .eer-table td[data-label=""]::before{display:none}
+  .eer-admin-wrap .eer-table code{white-space:normal;word-break:break-word}
+  .eer-admin-wrap .eer-link-primary-actions,
+  .eer-admin-wrap .eer-share-actions{display:grid;grid-template-columns:1fr;gap:8px}
+  .eer-admin-wrap .eer-link-primary-actions .button,
+  .eer-admin-wrap .eer-share-actions .button{width:100%;box-sizing:border-box;text-align:center}
+  .eer-admin-wrap .eer-share-dialog{width:100%;max-height:calc(100vh - 24px);padding:18px;border-radius:16px}
+}
+
+@media (max-width:480px){
+  .eer-admin-wrap .eer-table td{grid-template-columns:1fr;gap:4px}
+  .eer-admin-wrap .eer-table td::before{font-size:12px;text-transform:uppercase;letter-spacing:.02em;color:#646970}
+  .eer-admin-wrap .button,
+  .eer-admin-wrap .button-primary,
+  .eer-admin-wrap .button-secondary{width:100%;text-align:center;margin-bottom:6px}
+  .eer-admin-wrap .eer-share-close{right:10px;top:10px}
+}
